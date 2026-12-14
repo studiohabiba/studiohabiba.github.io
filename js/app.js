@@ -14,7 +14,7 @@ function grid(){return '<div class="grid">'+P.map(function(p,i){return card(p,i,
 function home(){
   var cards='',n=P.length?Math.max(14,P.length):0;
   for(var k=0;k<n;k++)cards+=card(P[k%P.length],k%P.length,'card');
-  app.innerHTML='<section class="hero"><div class="stick"><h1 class="mark">studio by habibah</h1><div class="scene"><div class="ring">'+cards+'</div></div>'+
+  app.innerHTML='<section class="hero"><div class="stick"><h1 class="mark"><img src="images/logo.png" alt="Studio Habiba — ستوديو حبيبة"></h1><div class="scene"><div class="ring">'+cards+'</div></div>'+
     (P.length?'':'<p>Projects are coming soon.</p>')+'</div></section>'+
     '<p class="line">'+esc(S.tagline||'')+'<br><span lang="ar" dir="rtl">كل الشغل في مكان واحد</span></p><section class="page">'+grid()+'</section>';
   spin();
@@ -24,17 +24,21 @@ function spin(){
   if(!n)return;
   var rot=0,vel=0,drag=false,x=0,moved=0,hover=null;
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function tick(){
+  var sp=null,last=0;
+  function tick(now){
+    var dt=Math.min(50,(now||0)-last)||16;last=now||0;
     var w=cards[0].offsetWidth,R=Math.round((w+14)/(2*Math.tan(Math.PI/n)));
     if(!drag){rot+=vel+(hover||still?0:.08);vel*=.92;}
     var hero=app.querySelector('.hero'),H=innerHeight;
-    var p=Math.min(1,Math.max(0,scrollY/(hero.offsetHeight-H)));
-    var m=Math.min(1,p/.35),q=Math.max(0,(p-.3)/.7);q=q*q*(3-2*q);
-    mark.style.transform='translate(-50%,'+(1-m)*H*.15+'px) scale('+(1-m*.68)+')';
-    scene.style.transform='translateY('+(-q*H*1.05)+'px) scale('+(1+q*1.4)+')';
+    var goal=Math.min(1,Math.max(0,scrollY/(hero.offsetHeight-H)));
+    sp=sp===null||still?goal:sp+(goal-sp)*(1-Math.exp(-dt/170));
+    var p=sp;
+    var m=Math.min(1,p/.45),q=Math.max(0,(p-.12)/.88);m=m*m*(3-2*m);q=q*q*q*(q*(q*6-15)+10);
+    mark.style.transform='translate(-50%,'+(1-m)*H*.03+'px) scale('+(1-m*(1-56/mark.offsetHeight||0))+')';
+    scene.style.transform='translateY('+(-q*H*1.15)+'px) scale('+(1+q*1.7)+')';
     scene.style.pointerEvents=p>.3?'none':'auto';
     if(p>.3&&hover)focus(null);
-    var tilt=4+q*12;
+    var tilt=4+q*17;
     ring.style.transform='translateY('+(-R*Math.sin(tilt*Math.PI/180))+'px) translateZ('+-R+'px) rotateX('+-tilt+'deg) rotateY('+rot+'deg)';
     cards.forEach(function(c,i){
       var a=i*360/n;
