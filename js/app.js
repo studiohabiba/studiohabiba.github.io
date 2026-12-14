@@ -15,7 +15,7 @@ function home(){
   var cards='',n=P.length?Math.max(14,P.length):0;
   for(var k=0;k<n;k++)cards+=card(P[k%P.length],k%P.length,'card');
   app.innerHTML='<section class="hero"><h1 class="mark">studio by habibah</h1><div class="scene"><div class="ring">'+cards+'</div></div>'+
-    (P.length?'<p class="pick">'+esc(P[0].title)+'<small>Featured project</small></p>':'<p>Projects are coming soon.</p>')+'</section>'+
+    (P.length?'':'<p>Projects are coming soon.</p>')+'</section>'+
     '<p class="line">'+esc(S.tagline||'')+'<br><span lang="ar" dir="rtl">كل الشغل في مكان واحد</span></p><section class="page">'+grid()+'</section>';
   spin();
 }
@@ -27,6 +27,9 @@ function spin(){
   function tick(){
     var w=cards[0].offsetWidth,R=Math.round((w+14)/(2*Math.tan(Math.PI/n)));
     if(!drag){rot+=vel+(hover||still?0:.08);vel*=.92;}
+    var t=Math.min(1,Math.max(0,scrollY/(innerHeight*.6)));
+    scene.style.transform='translateY('+(-t*160)+'px)';
+    scene.style.opacity=1-t;
     ring.style.transform='translateZ('+-R+'px) rotateY('+rot+'deg)';
     cards.forEach(function(c,i){
       var a=i*360/n;
