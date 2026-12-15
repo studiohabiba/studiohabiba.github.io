@@ -118,7 +118,12 @@
       "category": "Graphic Design",
       "year": "2024",
       "featured": true,
-      "images": [],
+      "images": [
+        {
+          "image": "/images/uploads/اضحك.png",
+          "caption": ""
+        }
+      ],
       "description": "A custom Arabic lettering piece for the word \"اضحك\" (Idhak, \"laugh\"). Bold, heavy black letterforms overlap and interlock, with a thin white outline separating the layers and a single dot accent above.",
       "role": "Arabic lettering, typography",
       "process": "I started by sketching the word with heavy, rounded letterforms, then built it digitally and refined the curves. I overlapped the letters so they lock into each other, and added a thin white outline to separate each layer and keep the shapes readable."
@@ -128,7 +133,16 @@
       "category": "Graphic Design",
       "year": "2025",
       "featured": true,
-      "images": [],
+      "images": [
+        {
+          "image": "/images/uploads/Artboard 1.png",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/Artboard ٤.png",
+          "caption": ""
+        }
+      ],
       "description": "Two posters exploring the word \"water\" through expressive Arabic lettering. The letterforms are loose and ink-like, as if made of water itself. The first poster pairs the lettering with black water ripples, and the second focuses on the lettering alone, with a small star shape and a quiet \"water.\" caption.",
       "role": "Arabic lettering, poster design",
       "process": "I wanted the letters to feel like water, so I drew the word with loose, flowing strokes with irregular edges, like ink dropped on paper. For the first poster, I added a black-and-white water ripple graphic below the lettering to extend the idea. For the second, I zoomed in on the lettering and kept the layout minimal, with a small star shape and a \"water.\" caption at the bottom."
