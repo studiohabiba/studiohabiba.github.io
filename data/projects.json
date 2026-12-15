@@ -87,7 +87,28 @@
       "category": "Branding & Visual Identity",
       "year": "September 2024",
       "featured": true,
-      "images": [],
+      "images": [
+        {
+          "image": "/images/uploads/Bakery_Mockup_5.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/7.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/Artboard ٣.png",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/Artboard ٢.png",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/]]]1.png",
+          "caption": ""
+        }
+      ],
       "description": "Logo design for Raghif, a bakery offering international baked goods made by Egyptian hands. A custom Arabic lettering mark , shown in black, brown, and red versions.",
       "role": "Logo design, Arabic lettering",
       "process": "I started with the name \"Raghif\" (Arabic for loaf of bread) and built a custom lettering where the letters sit tightly together like a stack of loaves. A small red detail on top adds personality and a warm accent. I finalized the logo in three color versions: black, brown, and red."
