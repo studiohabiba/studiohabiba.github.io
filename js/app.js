@@ -16,7 +16,7 @@ function home(){
   for(var k=0;k<n;k++)cards+=card(P[k%P.length],k%P.length,'card');
   app.innerHTML='<section class="hero"><div class="stick"><h1 class="mark"><img src="images/logo.png" alt="Studio Habiba — ستوديو حبيبة"></h1><div class="scene"><div class="ring">'+cards+'</div></div>'+
     (P.length?'':'<p>Projects are coming soon.</p>')+'</div></section>'+
-    '<p class="line">'+esc(S.tagline||'')+'<br><span lang="ar" dir="rtl">كل الشغل في مكان واحد</span></p><section class="page">'+grid()+'</section>';
+    '<p class="line">'+esc(S.tagline||'')+'<br><span lang="ar" dir="rtl">مُبْدِعَة بَصَرِيّة تَسْتَكْشِف الثَّقَافَة البَصَرِيّة.</span></p><section class="page">'+grid()+'</section>';
   spin();
 }
 function spin(){
@@ -66,12 +66,12 @@ function route(){
   if(page==='work'&&p){
     app.innerHTML='<article class="page"><h1>'+esc(p.title)+'</h1><p>'+esc(p.description)+'</p>'+imgs(p).map(function(m){return '<img src="'+esc(m.image)+'" alt="'+esc(m.caption||p.title)+'">'}).join('')+'</article>';
   }else if(page==='work'){
-    app.innerHTML='<section class="page"><h1>Work <span lang="ar">الأعمال</span></h1>'+grid()+'</section>';
+    app.innerHTML='<section class="page"><h1>Work <span lang="ar">الْأَعْمَالُ</span></h1>'+grid()+'</section>';
   }else if(page==='about'){
-    app.innerHTML='<section class="page"><h1>About <span lang="ar">من أنا</span></h1><p>'+esc(S.about)+'</p></section>';
+    app.innerHTML='<section class="page"><h1>About <span lang="ar">مَنْ أَنَا</span></h1><p>'+esc(S.about)+'</p></section>';
   }else if(page==='contact'){
     var links=(S.links||[]).concat(S.email?[{label:S.email,url:'mailto:'+S.email}]:[]);
-    app.innerHTML='<section class="page links"><h1>Contact <span lang="ar">تواصل</span></h1>'+links.map(function(l){
+    app.innerHTML='<section class="page links"><h1>Contact <span lang="ar">تَوَاصَلْ</span></h1>'+links.map(function(l){
       var u=/^(https?:|mailto:)/.test(l.url)?l.url:'#';
       return '<a href="'+esc(u)+'" target="_blank" rel="noreferrer">'+esc(l.label)+' ↗</a>'}).join('')+'</section>';
   }else home();
