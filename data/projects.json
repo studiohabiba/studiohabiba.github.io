@@ -68,7 +68,16 @@
       "category": "Graphic Design",
       "year": "September 2024",
       "featured": true,
-      "images": [],
+      "images": [
+        {
+          "image": "/images/uploads/55.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/بوستر.jpg",
+          "caption": ""
+        }
+      ],
       "description": "",
       "role": "Graphic design, typography, mockup",
       "process": ""
