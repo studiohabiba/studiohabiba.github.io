@@ -1,204 +1,204 @@
 {
   "projects": [
     {
-      "title": "Project 01 — Poster Series",
-      "category": "Graphic Design",
-      "year": "",
-      "featured": true,
-      "description": "Add your project description here.",
-      "role": "",
-      "process": "",
-      "images": []
-    },
-    {
-      "title": "Project 02 — Visual Identity",
-      "category": "Branding & Visual Identity",
-      "year": "",
-      "featured": true,
-      "description": "Add your project description here.",
-      "role": "",
-      "process": "",
-      "images": []
-    },
-    {
-      "title": "Project 03 — Character Design",
-      "category": "Illustration & Character Design",
-      "year": "",
-      "featured": true,
-      "description": "Add your project description here.",
-      "role": "",
-      "process": "",
-      "images": []
-    },
-    {
-      "title": "Project 04 — Comic Story",
+      "title": "Project 01 — Poster & Storyboard — Short Animated Film",
       "category": "Comics & Visual Storytelling",
-      "year": "",
+      "year": "May 2024",
       "featured": true,
-      "description": "Add your project description here.",
-      "role": "",
-      "process": "",
-      "images": []
+      "images": [],
+      "description": "Poster and storyboard for a short animated film. The project translates the story's mood into a single poster image and a sequence of storyboard frames that plan the film's pacing, framing, and key moments.",
+      "role": "Poster design, storyboard artist",
+      "process": ""
     },
     {
-      "title": "Project 05 — Photography Series",
-      "category": "Photography",
-      "year": "",
+      "title": "Project 02 — T-Shirt Design",
+      "category": "Graphic Design",
+      "year": "September 2024",
       "featured": true,
-      "description": "Add your project description here.",
-      "role": "",
-      "process": "",
-      "images": []
+      "images": [],
+      "description": "",
+      "role": "Graphic design, typography, mockup",
+      "process": ""
+    },
+    {
+      "title": "Project 03 — Raghif — Bakery Logo",
+      "category": "Branding & Visual Identity",
+      "year": "September 2024",
+      "featured": true,
+      "images": [],
+      "description": "Logo design for Raghif, a bakery offering international baked goods made by Egyptian hands. A custom Arabic lettering mark , shown in black, brown, and red versions.",
+      "role": "Logo design, Arabic lettering",
+      "process": "I started with the name \"Raghif\" (Arabic for loaf of bread) and built a custom lettering where the letters sit tightly together like a stack of loaves. A small red detail on top adds personality and a warm accent. I finalized the logo in three color versions: black, brown, and red."
+    },
+    {
+      "title": "Project 04 — Idhak — Arabic Lettering",
+      "category": "Graphic Design",
+      "year": "2024",
+      "featured": true,
+      "images": [],
+      "description": "A custom Arabic lettering piece for the word \"اضحك\" (Idhak, \"laugh\"). Bold, heavy black letterforms overlap and interlock, with a thin white outline separating the layers and a single dot accent above.",
+      "role": "Arabic lettering, typography",
+      "process": "I started by sketching the word with heavy, rounded letterforms, then built it digitally and refined the curves. I overlapped the letters so they lock into each other, and added a thin white outline to separate each layer and keep the shapes readable."
+    },
+    {
+      "title": "Project 05 — Water — Arabic Lettering Posters",
+      "category": "Graphic Design",
+      "year": "2025",
+      "featured": true,
+      "images": [],
+      "description": "Two posters exploring the word \"water\" through expressive Arabic lettering. The letterforms are loose and ink-like, as if made of water itself. The first poster pairs the lettering with black water ripples, and the second focuses on the lettering alone, with a small star shape and a quiet \"water.\" caption.",
+      "role": "Arabic lettering, poster design",
+      "process": "I wanted the letters to feel like water, so I drew the word with loose, flowing strokes with irregular edges, like ink dropped on paper. For the first poster, I added a black-and-white water ripple graphic below the lettering to extend the idea. For the second, I zoomed in on the lettering and kept the layout minimal, with a small star shape and a \"water.\" caption at the bottom."
     },
     {
       "title": "Project 06 — Motion Experiment",
       "category": "Video & Motion",
       "year": "",
       "featured": true,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 07 — Editorial Design",
       "category": "Graphic Design",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 08 — Packaging Concept",
       "category": "Branding & Visual Identity",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 09 — Character Sheet",
       "category": "Illustration & Character Design",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 10 — Comic Cover",
       "category": "Comics & Visual Storytelling",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 11 — Art Direction",
       "category": "Art Direction",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 12 — Campaign Concept",
       "category": "Creative Concept",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 13 — Typography Study",
       "category": "Graphic Design",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 14 — Brand Applications",
       "category": "Branding & Visual Identity",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 15 — Illustrated World",
       "category": "Illustration & Character Design",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 16 — Storyboard",
       "category": "Video & Motion",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 17 — Photo Manipulation",
       "category": "Photography",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 18 — Zine Design",
       "category": "Editorial Design",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 19 — Visual Experiment",
       "category": "Experimental Visuals",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     },
     {
       "title": "Project 20 — Personal Project",
       "category": "Personal Work",
       "year": "",
       "featured": false,
+      "images": [],
       "description": "Add your project description here.",
       "role": "",
-      "process": "",
-      "images": []
+      "process": ""
     }
   ]
 }
