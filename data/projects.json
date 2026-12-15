@@ -5,7 +5,60 @@
       "category": "Comics & Visual Storytelling",
       "year": "May 2024",
       "featured": true,
-      "images": [],
+      "images": [
+        {
+          "image": "/images/uploads/روح.png",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0001.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0007.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0008.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0009.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0011.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0012.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0013.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0014.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0015.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0016.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0019.jpg",
+          "caption": ""
+        },
+        {
+          "image": "/images/uploads/IMG-20240417-WA0021.jpg",
+          "caption": ""
+        }
+      ],
       "description": "Poster and storyboard for a short animated film. The project translates the story's mood into a single poster image and a sequence of storyboard frames that plan the film's pacing, framing, and key moments.",
       "role": "Poster design, storyboard artist",
       "process": ""
